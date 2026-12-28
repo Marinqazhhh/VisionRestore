@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="405" viewBox="0 0 840 405">
+<rect width="840" height="405" rx="14" fill="#f3f6f7"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#152d40">
+<text x="30" y="39" text-anchor="start" font-size="22" fill="#152d40">Does a closer match to the input improve reconstruction?</text>
+<text x="30" y="70" text-anchor="start" font-size="15" fill="#152d40">Mean PSNR change in dB   /   Four back-projection steps relative to bicubic</text>
+<text x="32" y="113" text-anchor="start" font-size="15" fill="#152d40">Scale</text>
+<text x="119" y="113" text-anchor="start" font-size="15" fill="#152d40">Noise σ</text>
+<text x="466" y="113" text-anchor="middle" font-size="14" fill="#152d40">0</text>
+<text x="436" y="113" text-anchor="end" font-size="14" fill="#aa4329">Lower PSNR</text>
+<text x="495" y="113" text-anchor="start" font-size="14" fill="#076c60">Higher PSNR</text>
+<path d="M466 124 V377 M30 250 H808" stroke="#adbec6"/>
+<text x="39" y="150" text-anchor="start" font-size="15" fill="#152d40">2×</text>
+<text x="144" y="150" text-anchor="middle" font-size="15" fill="#152d40">0</text>
+<rect x="466.000" y="135" width="216.000" height="20" rx="3" fill="#08786c"/>
+<text x="690.0" y="150" text-anchor="start" font-size="14" fill="#08786c">+3.80</text>
+<text x="39" y="190" text-anchor="start" font-size="15" fill="#152d40">2×</text>
+<text x="144" y="190" text-anchor="middle" font-size="15" fill="#152d40">4</text>
+<rect x="466.000" y="175" width="37.770" height="20" rx="3" fill="#08786c"/>
+<text x="511.77039844126836" y="190" text-anchor="start" font-size="14" fill="#08786c">+0.67</text>
+<text x="39" y="230" text-anchor="start" font-size="15" fill="#152d40">2×</text>
+<text x="144" y="230" text-anchor="middle" font-size="15" fill="#152d40">12</text>
+<rect x="427.219" y="215" width="38.781" height="20" rx="3" fill="#aa4329"/>
+<text x="419.2188730664182" y="230" text-anchor="end" font-size="14" fill="#aa4329">-0.68</text>
+<text x="39" y="280" text-anchor="start" font-size="15" fill="#152d40">4×</text>
+<text x="144" y="280" text-anchor="middle" font-size="15" fill="#152d40">0</text>
+<rect x="466.000" y="265" width="111.113" height="20" rx="3" fill="#08786c"/>
+<text x="585.1134684338576" y="280" text-anchor="start" font-size="14" fill="#08786c">+1.96</text>
+<text x="39" y="320" text-anchor="start" font-size="15" fill="#152d40">4×</text>
+<text x="144" y="320" text-anchor="middle" font-size="15" fill="#152d40">4</text>
+<rect x="466.000" y="305" width="72.757" height="20" rx="3" fill="#08786c"/>
+<text x="546.756556684831" y="320" text-anchor="start" font-size="14" fill="#08786c">+1.28</text>
+<text x="39" y="360" text-anchor="start" font-size="15" fill="#152d40">4×</text>
+<text x="144" y="360" text-anchor="middle" font-size="15" fill="#152d40">12</text>
+<rect x="441.948" y="345" width="24.052" height="20" rx="3" fill="#aa4329"/>
+<text x="433.9483652710214" y="360" text-anchor="end" font-size="14" fill="#aa4329">-0.42</text>
+</g></svg>
